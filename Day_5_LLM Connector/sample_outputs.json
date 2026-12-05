@@ -1,0 +1,35 @@
+{
+  "single_user": {
+    "name": "Priya Sharma",
+    "age": 28,
+    "email": "priya.s@example.com"
+  },
+  "multiple_users": {
+    "users": [
+      {
+        "name": "Alice Johnson",
+        "age": 29,
+        "email": "alice.johnson@example.com"
+      },
+      {
+        "name": "Michael Smith",
+        "age": 34,
+        "email": "michael.smith@example.com"
+      },
+      {
+        "name": "Emily Davis",
+        "age": 25,
+        "email": "emily.davis@example.com"
+      }
+    ]
+  },
+  "invoice": {
+    "vendor": "Sharma Traders",
+    "invoice_number": "INV-2041",
+    "total_amount": 145500.0,
+    "items": [
+      "2 laptops",
+      "1 printer"
+    ]
+  }
+}
