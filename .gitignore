@@ -1,0 +1,17 @@
+# Secrets - never upload
+.env
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated files from Day 6
+Day_6_Context_Engineering/sessions_log.json
+Day_6_Context_Engineering/token_report.html
+Day_6_Context_Engineering/vacation_agent_scratchpad.md
+
+# Editor settings
+.vscode/
