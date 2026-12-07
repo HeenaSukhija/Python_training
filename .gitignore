@@ -15,3 +15,9 @@ Day_6_Context_Engineering/vacation_agent_scratchpad.md
 
 # Editor settings
 .vscode/
+
+# Day 7 generated files
+Day_7_RAG/chroma_db/
+Day_7_RAG/upload/
+__pycache__/
+*.gguf
