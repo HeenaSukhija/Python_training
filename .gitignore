@@ -21,3 +21,7 @@ Day_7_RAG/chroma_db/
 Day_7_RAG/upload/
 __pycache__/
 *.gguf
+
+# Day 9 generated files
+Day_9_RAG_Pipeline/chroma_db*/
+Day_9_RAG_Pipeline/*.pdf
