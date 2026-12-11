@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LLM Agents: From Chatbots to Autonomous Assistants (2023 onwards)</title>
+</head>
+<body>
+  <h1>LLM Agents: From Chatbots to Autonomous Assistants (2023 onwards)</h1>
+
+  <h2>What Is an LLM Agent?</h2>
+  <p>An LLM agent is a system that uses a large language model as its reasoning engine to decide what actions to take in order to reach a goal. A normal chatbot answers one message at a time. An agent can plan several steps, call external tools, look at the results and decide what to do next. This loop continues until the task is complete.</p>
+
+  <h2>Main Components of an Agent</h2>
+  <ul>
+    <li><strong>The LLM (brain):</strong> understands the goal, reasons about it and chooses the next action.</li>
+    <li><strong>Tools:</strong> functions the agent can call, such as web search, a calculator, a code interpreter, a database query or an email API.</li>
+    <li><strong>Memory:</strong> short-term memory holds the current conversation and steps; long-term memory often uses a vector database, similar to a RAG system, to store and retrieve past information.</li>
+    <li><strong>Planning:</strong> the ability to break a large task into smaller steps.</li>
+  </ul>
+
+  <h2>The ReAct Pattern</h2>
+  <p>ReAct, short for "Reasoning and Acting," was proposed in 2022. In ReAct, the model alternates between a thought (reasoning about what to do), an action (calling a tool) and an observation (reading the tool's result). This simple loop is the basis of many agent frameworks. Tool calling, also called function calling, became a standard feature of LLM APIs in 2023, which made agents much easier to build.</p>
+
+  <h2>How Are LLM Agents Useful?</h2>
+  <p>LLM agents are useful because they can complete multi-step tasks instead of only producing text. Common uses include:</p>
+  <ul>
+    <li><strong>Research assistants:</strong> searching the web, reading several sources and writing a summary with citations.</li>
+    <li><strong>Coding assistants:</strong> reading a codebase, writing code, running tests and fixing errors in a loop.</li>
+    <li><strong>Customer support:</strong> looking up order details in a database and taking actions such as issuing a refund.</li>
+    <li><strong>Data analysis:</strong> writing and running code to clean data, compute statistics and create charts.</li>
+    <li><strong>Workflow automation:</strong> connecting tools such as email, calendars and documents to complete office tasks.</li>
+  </ul>
+  <p>Agents often use retrieval-augmented generation (RAG) as one of their tools. For example, an agent can query a company's internal documents stored in a vector database before answering, which keeps its answers grounded.</p>
+
+  <h2>Frameworks for Building Agents</h2>
+  <p>Developers use frameworks such as LangChain and LangGraph to build agents. LangGraph represents an agent or a RAG pipeline as a graph of steps, called nodes, connected by edges, with a shared state passed between them. A simple RAG pipeline in LangGraph has a "retrieve" node followed by a "generate" node. An agent adds loops and decision points so the model can choose which tool to call next.</p>
+
+  <h2>Challenges and Risks</h2>
+  <ul>
+    <li><strong>Reliability:</strong> small mistakes in early steps can grow over a long chain of actions.</li>
+    <li><strong>Hallucination:</strong> agents can still invent facts, just like the LLMs they are built on.</li>
+    <li><strong>Safety:</strong> agents that take real actions need permissions, human approval for important steps and protection against prompt injection.</li>
+    <li><strong>Cost and speed:</strong> many LLM calls per task can be slow and expensive.</li>
+    <li><strong>Evaluation:</strong> agents are harder to test than simple chatbots; frameworks such as Ragas add metrics for tool-call accuracy and goal completion.</li>
+  </ul>
+
+  <h2>Looking Back Across the Years</h2>
+  <p>LLM agents connect many ideas from AI history. Like the General Problem Solver of the 1950s, they try to reach goals by planning steps. Like expert systems, they are applied to practical tasks, but they use learned language models instead of hand-written rules. And like ELIZA, they can seem more capable than they really are, so careful evaluation remains important.</p>
+</body>
+</html>

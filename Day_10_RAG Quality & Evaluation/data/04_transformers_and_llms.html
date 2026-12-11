@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Transformers and Large Language Models (2017-2023)</title>
+</head>
+<body>
+  <h1>Transformers and Large Language Models (2017-2023)</h1>
+
+  <h2>The Transformer Architecture (2017)</h2>
+  <p>In 2017, researchers at Google published the paper "Attention Is All You Need," which introduced the Transformer. Earlier sequence models such as RNNs and LSTMs processed text one word at a time. The Transformer uses self-attention instead, so every word can look at every other word in the sentence at the same time. This makes training much more parallel and allows models to be trained on far larger datasets using GPUs.</p>
+
+  <h2>Pre-training and Fine-tuning</h2>
+  <p>A key idea of this period is pre-training. A model is first trained on a huge amount of general text to learn language patterns, and then fine-tuned for specific tasks. In 2018, Google released BERT, an encoder-only Transformer that reads text in both directions and became very strong at understanding tasks such as classification and question answering. In the same year, OpenAI released GPT, a decoder-only Transformer trained to predict the next word.</p>
+
+  <h2>Scaling Up: GPT-2 and GPT-3</h2>
+  <p>OpenAI released GPT-2 in 2019 with 1.5 billion parameters and GPT-3 in 2020 with 175 billion parameters. Researchers found that making models larger and training them on more data steadily improved performance; these patterns are called scaling laws. GPT-3 showed few-shot learning: it could perform a new task after seeing only a few examples in its prompt, without any extra training.</p>
+
+  <h2>Instruction Tuning and ChatGPT (2022)</h2>
+  <p>Large pre-trained models are good at continuing text but not always good at following instructions. To fix this, researchers used instruction tuning and reinforcement learning from human feedback (RLHF). In RLHF, humans rank model answers, and the model is trained to prefer the answers people rate higher. OpenAI released ChatGPT in November 2022. It reached millions of users within days and made large language models (LLMs) widely known to the public. Other assistants, such as Anthropic's Claude and Google's Gemini, followed.</p>
+
+  <h2>Limitations of LLMs</h2>
+  <ul>
+    <li><strong>Hallucination:</strong> LLMs can produce confident answers that are false.</li>
+    <li><strong>Knowledge cutoff:</strong> a model only knows what was in its training data.</li>
+    <li><strong>No access to private data:</strong> a model does not know a company's internal documents unless they are provided.</li>
+  </ul>
+
+  <h2>Retrieval-Augmented Generation (RAG)</h2>
+  <p>Retrieval-augmented generation was proposed in 2020 by researchers at Facebook AI Research to reduce these limitations. In a RAG system, documents are split into chunks, converted into embedding vectors and stored in a vector database such as Qdrant. When a user asks a question, the system retrieves the most similar chunks and gives them to the LLM as context. The LLM then answers using that context. This grounds answers in real sources, reduces hallucination and lets the model use up-to-date or private information without retraining.</p>
+
+  <p>RAG systems are often evaluated with frameworks such as Ragas. Common metrics include faithfulness (is the answer supported by the retrieved context?), context recall (did retrieval find the information needed?) and answer relevancy (does the answer address the question?).</p>
+
+  <h2>Key Takeaways</h2>
+  <ul>
+    <li>The Transformer (2017) replaced RNNs with self-attention.</li>
+    <li>Scaling models and data led to GPT-3 and few-shot learning.</li>
+    <li>RLHF and instruction tuning made ChatGPT (2022) useful for everyday users.</li>
+    <li>RAG connects LLMs to external documents to reduce hallucination.</li>
+  </ul>
+</body>
+</html>
